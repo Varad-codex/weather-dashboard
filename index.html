@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <meta name="description" content="Real-time Weather Dashboard using Fetch API">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <h1>🌤 Weather Dashboard</h1>
+
+            <p>
+                Get real-time weather updates for any city.
+            </p>
+
+        </header>
+
+        <!-- Search -->
+
+        <section class="search-box">
+
+            <input type="text" id="cityInput" placeholder="Enter city name">
+
+            <button id="searchBtn">
+
+                Search
+
+            </button>
+            <button id="locationBtn">
+
+                📍 Use My Location
+
+            </button>
+
+        </section>
+
+        <!-- Loading -->
+
+        <p id="loading" class="hidden">
+
+            Loading...
+
+        </p>
+
+        <!-- Error -->
+
+        <p id="error" class="hidden"></p>
+
+        <!-- Weather Card -->
+
+        <section id="weatherCard" class="weather-card hidden">
+
+            <div class="city-info">
+
+                <img id="countryFlag" src="" alt="Country Flag">
+
+                <div class="city-details">
+
+                    <h2 id="cityName"></h2>
+
+                    <p id="dateTime"></p>
+
+                </div>
+
+            </div>
+
+
+            <canvas id="weatherIcon" width="128" height="128"></canvas>
+
+            <h1 id="temperature">
+
+                25°C
+
+            </h1>
+
+            <p id="description">
+
+                Clear Sky
+
+            </p>
+
+            <div class="weather-grid">
+
+                <div class="info-box">
+
+                    💧
+
+                    <h3>Humidity</h3>
+
+                    <p id="humidity">
+
+                        70%
+
+                    </p>
+
+                </div>
+
+                <div class="info-box">
+
+                    🌬
+
+                    <h3>Wind</h3>
+
+                    <p id="wind">
+
+                        15 km/h
+
+                    </p>
+
+                </div>
+
+                <div class="info-box">
+
+                    🌅
+
+                    <h3>Sunrise</h3>
+
+                    <p id="sunrise">
+
+                        --
+
+                    </p>
+
+                </div>
+
+                <div class="info-box">
+
+                    🌇
+
+                    <h3>Sunset</h3>
+
+                    <p id="sunset">
+
+                        --
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <script src="js/script.js"></script>
+    
+
+</body>
+
+</html>
